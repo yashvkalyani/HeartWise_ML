@@ -62,7 +62,13 @@ def generate_pdf_report(patient_data, pred_label, confidence):
     pdf = FPDF()
     pdf.add_page()
     pdf.set_font("Arial", "B", 16)
-    pdf.cell(190, 10, "AI Clinical Risk Assessment Report", ln=True, align="C")
+    pdf.cell(
+        190,
+        10,
+        "Heartwise ML Clinical Risk Assessment Report",
+        ln=True,
+        align="C",
+    )
     pdf.set_font("Arial", "", 10)
     pdf.cell(
         190,
@@ -367,7 +373,7 @@ if model is not None and scaler is not None:
                 st.progress(float(prediction_proba[1]))
 
             st.divider()
-            st.markdown("### 🧠 Explainable AI (XAI): What Drove This Result?")
+            st.markdown("### ❤️ Why HeartWise Thinks So")
             st.caption(
                 "This chart visualizes how your clinical vitals deviate from a standardized healthy baseline. Bars pushing to the right increase statistical risk, while bars to the left represent protective or normal baselines."
             )
@@ -400,7 +406,7 @@ if model is not None and scaler is not None:
             st.plotly_chart(fig, use_container_width=True)
 
             st.divider()
-            st.markdown("### ⚡ Interactive 'What-If' Health Simulator")
+            st.markdown("### ⚡ 'What-If' Health Simulator")
             st.caption(
                 "Adjust the sliders below to simulate how lifestyle improvements or clinical changes could impact this specific risk score in real time."
             )
