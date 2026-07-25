@@ -6,7 +6,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Machine%20Learning-F7931E?logo=scikitlearn)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-An end-to-end Machine Learning project that predicts the likelihood of heart disease using multiple classification algorithms, custom feature engineering, and an interactive Streamlit application.
+An end-to-end Machine Learning project that predicts the likelihood of heart disease using multiple classification algorithms and an interactive Streamlit web application.
 
 > **✅ Project Status:** Completed. Multiple machine learning models were trained, evaluated, and compared to identify the best-performing classifier.
 
@@ -14,7 +14,7 @@ An end-to-end Machine Learning project that predicts the likelihood of heart dis
 
 # 🌐 Live Demo
 
-🚀 Try the deployed application here:
+Try the deployed application here:
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://heartwise-ml.streamlit.app/)
 
@@ -26,49 +26,49 @@ The deployed web application uses the **K-Nearest Neighbors (KNN)** model, which
 
 - ❤️ Real-time Heart Disease Risk Prediction
 - 📊 Personalized Risk Assessment
-- ❤️ **Why HeartWise Thinks So** — Explainable AI (XAI) insights
+- ❤️ **Why HeartWise Thinks So** – Explainable AI-inspired prediction insights
 - 🎛️ What-If Health Simulator
 - 📄 Downloadable **HeartWise ML Clinical Risk Assessment Report (PDF)**
-- 📈 Interactive Plotly Visualizations
-- 📚 Medical Glossary & Health Guidance
-- 💡 Normal Range Guidance for Medical Inputs
-- 📝 Contextual Tooltips for Medical Terminology
-- 📱 Responsive and User-Friendly Interface
+- 📈 Interactive Plotly visualizations
+- 📚 Medical glossary with expandable explanations
+- 💡 Normal range guidance for medical inputs
+- 📝 Helpful tooltips for medical terminology
+- 📱 Clean and responsive Streamlit interface
 
 ---
 
-# 📊 Preprocessing Pipeline
+# 📊 Machine Learning Workflow
 
-To ensure reliable model performance and prevent data leakage, the dataset follows a structured preprocessing pipeline.
+The project follows a complete machine learning workflow:
 
-### 1️⃣ Data Preprocessing
-
-- Checked for missing values
-- Explored feature distributions
-- Prepared the dataset for machine learning
-
-### 2️⃣ Categorical Encoding
-
-- Applied One-Hot Encoding to categorical features.
-- Used `drop_first=True` to reduce multicollinearity.
-
-### 3️⃣ Feature Scaling
-
-- Standardized numerical features using **StandardScaler** for distance-based algorithms such as KNN and SVM.
-
-### 4️⃣ Model Training
-
-- Trained and evaluated multiple classification algorithms.
-- Compared models using Accuracy and F1-Score.
-- Selected the best-performing model for deployment.
+1. Data Exploration and Understanding
+2. Data Preprocessing
+3. Categorical Feature Encoding
+4. Feature Scaling
+5. Model Training
+6. Model Evaluation
+7. Model Comparison
+8. Streamlit Deployment
 
 ---
 
-# 💡 Core Architecture
+# ⚙️ Data Preprocessing
 
-Instead of relying solely on raw medical attributes, this project improves predictive performance through custom feature engineering and interaction terms.
+The dataset was prepared before model training using standard preprocessing techniques.
 
-These engineered features enable the models to capture complex relationships between patient characteristics that may not be apparent from individual variables alone.
+### Data Preparation
+
+- Checked dataset quality
+- Prepared categorical and numerical features
+- Split data into training and testing sets
+
+### Categorical Encoding
+
+- Applied **One-Hot Encoding** for categorical variables.
+
+### Feature Scaling
+
+- Standardized numerical features using **StandardScaler** to improve the performance of distance-based machine learning algorithms.
 
 ---
 
@@ -93,9 +93,9 @@ These engineered features enable the models to capture complex relationships bet
 
 ### Analysis
 
-Among all evaluated classifiers, **K-Nearest Neighbors (KNN)** achieved the best overall performance, providing the highest Accuracy and F1-Score.
+Among all evaluated classifiers, **K-Nearest Neighbors (KNN)** achieved the highest overall performance, delivering the best balance between Accuracy and F1-Score.
 
-The deployed application therefore uses the trained **KNN model** for real-time predictions.
+The trained KNN model powers the deployed Streamlit application.
 
 ---
 
@@ -111,20 +111,20 @@ The deployed application therefore uses the trained **KNN model** for real-time 
 
 # 🛠️ Tech Stack
 
-### Programming
+### Programming Language
 
 - Python
+
+### Data Analysis
+
+- NumPy
+- Pandas
 
 ### Machine Learning
 
 - Scikit-learn
 
-### Data Processing
-
-- NumPy
-- Pandas
-
-### Visualization
+### Data Visualization
 
 - Matplotlib
 - Seaborn
@@ -142,31 +142,28 @@ The deployed application therefore uses the trained **KNN model** for real-time 
 
 # 🚀 Project Workflow
 
-```
-Medical Dataset
-       │
-       ▼
-Data Cleaning
-       │
-       ▼
-Feature Engineering
-       │
-       ▼
-Categorical Encoding
-       │
-       ▼
-Feature Scaling
-       │
-       ▼
-Model Training
-       │
-       ▼
-Model Evaluation
-       │
-       ▼
+```text
+Heart Disease Dataset
+          │
+          ▼
+Data Exploration
+          │
+          ▼
+Data Preprocessing
+          │
+          ▼
+Encoding & Feature Scaling
+          │
+          ▼
+Train Multiple ML Models
+          │
+          ▼
+Performance Evaluation
+          │
+          ▼
 Best Model (KNN)
-       │
-       ▼
+          │
+          ▼
 Streamlit Deployment
 ```
 
@@ -175,39 +172,30 @@ Streamlit Deployment
 # 🔮 Future Improvements
 
 - Hyperparameter tuning using GridSearchCV and RandomizedSearchCV
-- Cross-validation for more robust model evaluation
-- Feature selection and dimensionality reduction
-- Ensemble learning (Random Forest, XGBoost, LightGBM)
-- Prediction history for users
-- Authentication and user profiles
-- Cloud database integration
-- Improved analytics dashboard
+- Cross-validation for more robust evaluation
+- Additional classification algorithms
+- Ensemble learning (Random Forest, XGBoost)
+- Prediction history
+- User authentication
+- Enhanced dashboard and analytics
 
 ---
 
 # 📌 Conclusion
 
-This project demonstrates an end-to-end Machine Learning workflow for heart disease prediction, including:
+This project demonstrates a complete end-to-end Machine Learning workflow for heart disease prediction, covering data preprocessing, model training, evaluation, comparison, and deployment.
 
-- Data preprocessing
-- Feature engineering
-- Model training
-- Model evaluation
-- Model comparison
-- Explainable AI
-- Interactive Streamlit deployment
+Five machine learning classifiers were trained and evaluated, with **K-Nearest Neighbors (KNN)** emerging as the best-performing model, achieving an **Accuracy of 89.67%** and an **F1-Score of 0.9073**.
 
-Among five evaluated classifiers, **K-Nearest Neighbors (KNN)** achieved the best performance with an **Accuracy of 89.67%** and an **F1-Score of 0.9073**.
+The trained model has been deployed as **HeartWise ML**, an interactive Streamlit application that enables users to:
 
-The trained model has been deployed as **HeartWise ML**, an interactive web application that allows users to:
-
-- Predict heart disease risk
-- Understand what influenced the prediction
-- Experiment with health parameters using the What-If Simulator
+- Predict heart disease risk in real time
+- Understand the factors influencing the prediction
+- Explore how changing health parameters affects predictions using the What-If Health Simulator
 - Download a personalized Clinical Risk Assessment Report
-- Learn medical terminology through built-in guidance
+- Learn medical terminology through built-in guidance and tooltips
 
-The project highlights how thoughtful preprocessing, feature engineering, and user-centered application design can improve both predictive performance and usability.
+This project combines machine learning with an intuitive user interface to make predictive healthcare more understandable and accessible.
 
 ---
 
