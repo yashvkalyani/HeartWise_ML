@@ -132,7 +132,7 @@ with st.sidebar:
     )
 
 st.markdown(
-    "<h1 class='main-header'>❤️ Heart Disease Risk Predictor</h1>",
+    "<h1 class='main-header'>❤️ HeartWise</h1>",
     unsafe_allow_html=True,
 )
 
