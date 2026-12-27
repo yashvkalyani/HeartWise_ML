@@ -1,6 +1,6 @@
 # ❤️ Heart Disease Prediction Engine
 
-![GitHub release](https://img.shields.io/github/v/release/Yash4305d-y/Heart_Disease_Prediction_Engine)
+![GitHub release](https://img.shields.io/github/v/release/yashvkalyani/HeartWise_ML)
 ![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Deployed-FF4B4B?logo=streamlit)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Machine%20Learning-F7931E?logo=scikitlearn)
